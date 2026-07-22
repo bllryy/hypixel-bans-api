@@ -1,0 +1,6 @@
+.env
+.git
+.gitignore
+api
+README.md
+*.md
